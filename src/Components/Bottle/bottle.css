@@ -1,0 +1,11 @@
+.bottle-card{
+    border: 2px solid rgb(24, 14, 54);
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(167, 210, 161);
+    color: rgb(3, 85, 3);
+}
+.bottle-card img{
+    width: 350px;
+    border-radius: 10px;
+}
